@@ -1,0 +1,38 @@
+/* ID Selector */
+#name {
+    color: red;
+    text-align: center;
+}
+ 
+/* Class Selector */
+.contact {
+    color: green;
+}
+ 
+/* Class Selector */
+.section-title {
+    color: darkred;
+    background-color: lightgray;
+}
+ 
+/* ID Selector */
+#experience {
+    border: 1px solid black;
+    padding: 10px;
+}
+ 
+/* ID Selector */
+qualification-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+ 
+qualification-table th {
+    background-color: lightblue;
+}
+ 
+qualification-table th,
+qualification-table td {
+    border: 1px solid black;
+    padding: 8px;
+}

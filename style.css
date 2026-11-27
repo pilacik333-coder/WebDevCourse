@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+	background-color: #f0f6f9;
+}
+ 
+h1 {
+    color: blue;
+}
+ 
+h2 {
+    color: blue;
+}
+ 
+p {
+    line-height: 2.0;
+}
+ 
+table {
+    width: 50%;
+    border-collapse: collapse;
+}
+ 
+th {
+    background-color: lightgray;
+}
+ 
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+}
+ 
+ul {
+    margin-left: 20px;
+}
+#picture {
+    margin-left: 500px;
+}
